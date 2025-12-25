@@ -17,7 +17,7 @@
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 Breath_Monitor/
@@ -34,7 +34,7 @@ Breath_Monitor/
 
 ```
 
-🛠️ Prerequisites
+ Prerequisites
 -----------------
 
 Before running the system, ensure you have:
@@ -47,7 +47,7 @@ Before running the system, ensure you have:
 
 * * * * *
 
-🚀 Installation & Setup
+ Installation & Setup
 -----------------------
 
 ### 1\. Initial Setup (Do this once)
@@ -68,7 +68,7 @@ Before running the system, ensure you have:
 
 * * * * *
 
-🖥️ How to Run
+ How to Run
 --------------
 
 -   Double-click **START_APP.bat**.
@@ -89,7 +89,7 @@ Before running the system, ensure you have:
 
 * * * * *
 
-🔔 Setting Up Telegram Alerts
+ Setting Up Telegram Alerts
 -----------------------------
 
 To let the user receive warnings on their phone:
@@ -108,7 +108,7 @@ To let the user receive warnings on their phone:
 
 * * * * *
 
-⚙️ Usage Guide
+ Usage Guide
 --------------
 
 -   **New Day:** If you want to force a new day manually, click **"Start New Demo Day"** in the sidebar. The system also auto-increments days if the device resets its counter to 0.
@@ -121,7 +121,7 @@ To let the user receive warnings on their phone:
 
 * * * * *
 
-⚠️ Troubleshooting
+ Troubleshooting
 ------------------
 
 **The Bridge window opens and closes immediately.**
